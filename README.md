@@ -21,9 +21,9 @@ i follow *PPLxUL* (most sets in the rep range of 5-10):
   * *Bicep Movement #1*: 2xFail
   * *Bicep Movement #2*: 2xFail
 * **L(egs)**
-  * *Plyometrics*: pogos 3x15s, snap-downs 3x5, broad jumps 3x5
-  * *Squat Pattern*: 1xWarm, 3x3-5, 1RIR
-  * *Hip Hinge*: 1xWarm, 3x3-5, 1RIR
+  * *Plyometrics*: weighted jump squats 5x5, knee to squat jumps 5x5, pogos 5x15s
+  * *Squat Pattern*: 2xWarm, 3x3-5, 1RIR
+  * *Hip Hinge*: 2xWarm, 3x3-5, 1RIR
   * *Hanging Leg Raises*: 3xFail
   * *Cable Crunch*: 3xFail
 * **U(pper)**
